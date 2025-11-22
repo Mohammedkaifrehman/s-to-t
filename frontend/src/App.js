@@ -414,7 +414,7 @@ const SignLanguageApp = () => {
                     <div className="mt-4 space-y-4">
                       <div>
                         <label className="text-sm font-medium mb-2 block">Select Letter to Capture</label>
-                        <div className="grid grid-cols-13 gap-1">
+                        <div className="grid grid-cols-13 gap-1 max-w-full overflow-x-auto">
                           {LABELS.map(label => (
                             <Button
                               key={label}
